@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hola, soy José Rocha
 
-<!--
-**Jomirous/jomirous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Desarrollador Full Stack | Node.js | React | Firebase  
+💡 Apasionado por crear productos digitales y soluciones reales
 
-Here are some ideas to get you started:
+- 🔭 Actualmente trabajando en proyectos con Node.js y React
+- 🌱 Aprendiendo arquitectura backend y escalabilidad
+- 💼 Interesado en startups, marketplaces y productos SaaS
+- 📍 Colombia | Remoto
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
+![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)
+![Firebase](https://img.shields.io/badge/Firebase-orange?style=for-the-badge&logo=firebase)
+
+## 📫 Contáctame
+
+- 💼 LinkedIn: https://linkedin.com/in/tu-perfil
+- 🌐 Portafolio: https://tusitio.com
+- 📧 Email: jrochausuga@gmail.com
+
+
+
